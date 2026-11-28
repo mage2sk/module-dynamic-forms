@@ -6,6 +6,8 @@ The module ships two storefront templates: one for Hyva (Alpine.js) and one for 
 
 Product page: [kishansavaliya.com/magento-2-dynamic-forms.html](https://kishansavaliya.com/magento-2-dynamic-forms.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Form builder in the admin with drag-and-drop reordering of fields.
