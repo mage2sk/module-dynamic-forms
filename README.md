@@ -213,6 +213,10 @@ The four `panth_dynamic_form*` tables and their data, the `panth_dynamicforms/*`
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-dynamic-forms/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) walks an administrator through installation, configuration, creating a form, form types, the field builder, field types, email notifications, SEO settings, widgets, managing submissions, styling, theme compatibility and troubleshooting.
