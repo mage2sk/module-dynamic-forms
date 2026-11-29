@@ -209,7 +209,7 @@ The four `panth_dynamic_form*` tables and their data, the `panth_dynamicforms/*`
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-dynamic-forms.html](https://kishansavaliya.com/magento-2-dynamic-forms.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-dynamic-forms/issues)
 
