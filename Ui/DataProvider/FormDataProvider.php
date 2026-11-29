@@ -85,7 +85,7 @@ class FormDataProvider extends AbstractDataProvider
         if (!empty($data)) {
             $form = $this->collection->getNewEmptyItem();
             $form->setData($data);
-            $this->loadedData[$form->getId()] = $form->getData();
+            $this->loadedData[$form->getId() ?? ''] = $form->getData();
             $this->dataPersistor->clear('panth_dynamicforms_form');
         }
 
